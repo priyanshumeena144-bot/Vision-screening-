@@ -1,4 +1,4 @@
-# CogniHab Vision Screening
+#  Vision Screening
 
 CogniHab is a pediatric vision screening project that combines a Unity application, an AI interpretation service, and a web dashboard. It is designed to support screening workflows and explain results to families; it does not diagnose eye conditions.
 
